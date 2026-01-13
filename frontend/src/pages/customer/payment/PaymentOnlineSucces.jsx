@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import ReceiptPopup from "../../components/ReceiptPopup";
+import ReceiptPopup from "../../../components/ReceiptPopup";
 
 const PaymentOnlineSuccess = () => {
   const { state } = useLocation();

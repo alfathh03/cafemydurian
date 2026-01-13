@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { FaUtensils, FaShoppingBag } from "react-icons/fa"; 
-import Button from "../components/Button";
+import Button from "../../components/Button";
 
 const Home = () => {
   const navigate = useNavigate();

@@ -31,7 +31,7 @@ const CardMenu = ({
 
       {/* Product Image */}
       <img
-        src={image}
+        src={`http://localhost:5000${image}`}
         alt={name}
         className="w-full h-28 object-cover rounded-lg"
       />

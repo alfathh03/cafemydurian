@@ -40,7 +40,7 @@ const ReceiptPopup = ({
           {/* Nomor Antrian */}
           <div className="text-center mb-4">
             <p className="text-gray-600 text-sm">Nomor Antrian</p>
-            <p className="text-3xl font-bold text-amber-600">
+            <p className="text-3xl font-bold text-amber-500">
               {queueNumber || "-"}
             </p>
           </div>
@@ -82,7 +82,7 @@ const ReceiptPopup = ({
           )}
 
           {/* Total */}
-          <div className="flex justify-between font-bold text-lg text-amber-600">
+          <div className="flex justify-between font-bold text-lg text-amber-500">
             <span>Total</span>
             <span>Rp {totalPrice.toLocaleString()}</span>
           </div>

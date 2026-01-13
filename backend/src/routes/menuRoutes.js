@@ -1,11 +1,19 @@
 import express from "express";
-import { getMenus, createMenu, removeMenu, editMenu } from "../controllers/menuControllers.js";
+import {
+  getMenu,
+  createMenu,
+  deleteMenu,
+  updateMenu,
+} from "../controllers/menuController.js";
+import uploadMenu from "../middleware/uploadMenu.js";
 
 const router = express.Router();
 
-router.get("/", getMenus);
-router.post("/", createMenu);
-router.delete("/:id", removeMenu);
-router.put("/:id", editMenu);
+router.post("/", uploadMenu.single("image"), createMenu);
+router.get("/", getMenu);
+router.put("/:id", uploadMenu.single("image"), updateMenu);
+router.delete("/:id", deleteMenu);
 
 export default router;
+
+
